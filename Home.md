@@ -1,1 +1,1 @@
-Welcome to the togostanza-gem wiki!
+- [スタンザの作り方]
