@@ -31,3 +31,6 @@ To git@heroku.com:shrouded-plains-7930.git
 ```
 
 これでデプロイは完了です。`heroku open` コマンドで表示を確認してみてください。
+
+----
+Next: [[高度な機能]]
