@@ -1,5 +1,3 @@
-# Heroku へのデプロイ
-
 [Heroku](http://heroku.com) というサービスを使って自作のスタンザを公開する手順を説明します。
 
 [Windows 7でHerokuを始める - 結城浩のはてな日記](http://d.hatena.ne.jp/hyuki/20121113/heroku) を参考に、アカウントの作成と `heroku` コマンドのインストールを行ってください。
